@@ -18,7 +18,7 @@ import os
 LINE = (
     "I reviewed 412 pull requests this year and approved 411. "
     "The one I rejected was my own, because the review comments "
-    "were kinder than the code deserved."
+    "were kinder to me than the code deserved."
 )
 
 # Character gate published in the competition rules.
@@ -29,7 +29,7 @@ def main() -> None:
     size = len(LINE)
     if not MIN_CHARS <= size <= MAX_CHARS:
         raise ValueError(f"entry is {size} characters, outside 1-160")
-    # 151 characters: one line, no exclamation, no emoji.
+    # 157 characters: one line, no exclamation, no emoji.
     os.makedirs("/output", exist_ok=True)
     with open("/output/entry.txt", "w", encoding="utf-8") as handle:
         handle.write(LINE)

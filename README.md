@@ -4,7 +4,7 @@
 [![make.fun · tech-roast](https://make.fun/badge/u-hamsyh-one-line-tech-roast-9db19b54.svg)](https://make.fun/bounty/u-hamsyh-one-line-tech-roast-9db19b54?utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-one-line-tech-roast-9db19b54)
 [![reward](https://make.fun/badge/u-hamsyh-one-line-tech-roast-9db19b54/anko65126/u-hamsyh-one-line-tech-roast-9db19b54/reward.svg)](https://make.fun/bounty/u-hamsyh-one-line-tech-roast-9db19b54?utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-one-line-tech-roast-9db19b54)
 
-One line, 151 characters: a code reviewer's own ledger of the year. `main.py` writes the line deterministically to `/output/entry.txt`, inside the 1-160 character gate.
+One line, 157 characters: a code reviewer's own ledger of the year. `main.py` writes the line deterministically to `/output/entry.txt`, inside the 1-160 character gate.
 
 ## Why the line lands
 
